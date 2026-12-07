@@ -13,9 +13,11 @@ body{overflow-x:hidden}
 .plan-stage{text-align:center;background:#333;color:#fff;border-radius:10px;padding:10px;font-size:13px;letter-spacing:.28em;font-weight:700;line-height:1.5}
 .plan-stage .stage-dims{display:block;letter-spacing:.04em;font-size:11.5px;font-weight:600;opacity:.85;margin-top:2px;text-transform:none}
 .plan-upper{position:static;display:flex;justify-content:center;margin:12px 0 4px;min-height:52px}
-.side-entrance{pointer-events:none;position:absolute;right:-28px;top:256px;transform:rotate(90deg);border:1.5px dashed #9e1b21;color:#9e1b21;border-radius:6px;padding:4px 8px;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-align:center;line-height:1.25;width:118px;background:#faf7f2;z-index:6}
-.side-entrance small{display:block;font-weight:600;letter-spacing:0;text-transform:none;color:#666;font-size:9.5px;margin-top:1px}
-@media(max-width:560px){.side-entrance{right:-30px;top:257px;width:104px}.plan-upper{flex-wrap:wrap;gap:8px}}
+.side-entrance{pointer-events:none;position:absolute;right:12px;top:170px;width:48px;height:64px;color:#222;background:transparent;z-index:6}
+.side-opening{position:absolute;left:0;top:0;display:block;width:12px;height:64px;border-top:2px solid #222;border-bottom:2px solid #222}
+.side-label{position:absolute;left:31px;top:50%;transform:translate(-50%,-50%) rotate(90deg);width:118px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-align:center;line-height:1.25}
+.side-label small{display:block;font-weight:600;letter-spacing:0;text-transform:none;color:#666;font-size:9.5px;margin-top:1px}
+@media(max-width:560px){.side-entrance{right:6px}.plan-upper{flex-wrap:wrap;gap:8px}}
 .plan-vip{display:flex;justify-content:center;margin:12px 0 4px}
 .ptable{position:relative;z-index:5;pointer-events:auto;width:52px;height:52px;flex:0 0 52px;border-radius:50%;border:2px solid #5b2333;background:#fdf6ec;color:#5b2333;font-weight:700;font-size:16px;cursor:pointer;display:grid;place-items:center;padding:0;justify-self:center}
 .ptable:hover{background:#f3e3c8}.ptable.sel{background:#5b2333;color:#fff}.ptable.veg{border-color:#2e7d32;color:#2e7d32}.ptable.veg.sel{background:#2e7d32;color:#fff}
@@ -29,19 +31,22 @@ body{overflow-x:hidden}
 .slot-empty{pointer-events:none;width:52px;height:52px;justify-self:center}
 .plan-door{display:flex;justify-content:center;margin:0 auto;max-width:340px}
 .plan-door span{margin-left:0;width:36px;text-align:center;font-size:10px;letter-spacing:.14em;color:#9e1b21;font-weight:700;border:2px dashed #c0272d;border-top:0;border-radius:0 0 8px 8px;padding:3px 0 5px;writing-mode:vertical-rl}
-.plan-foot{position:relative;z-index:4;pointer-events:none;display:flex;align-items:flex-end;justify-content:flex-start;gap:10px;max-width:312px;margin:6px auto 0}
+.plan-foot{position:relative;z-index:4;pointer-events:none;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;max-width:312px;margin:6px auto 0}
 .foot-av-group{flex:0 0 auto;display:flex;gap:10px;align-items:flex-end}
 .av-box{flex:0 0 78px;width:78px;height:78px;background:#fff;border:1.5px solid #222;border-radius:2px;color:#222;display:grid;place-items:center;font-size:15px;font-weight:700;letter-spacing:.06em;text-align:center}
 .foot-av-group .foot-entrance{flex:1 1 auto}
-.foot-entrance{position:static;background:transparent;border:0;color:#222;padding:0 0 1px;font-size:11px;font-weight:700;letter-spacing:.08em;text-align:center;line-height:1.3;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px}
+.foot-entrance{position:static;background:transparent;border:0;color:#222;padding:0;font-size:11px;font-weight:700;letter-spacing:.08em;text-align:center;line-height:1.3;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px}
 .entrance-opening{display:block;width:92px;max-width:100%;height:12px;border-left:2px solid #222;border-right:2px solid #222}
 .foot-spacer{display:none}
 .foot-box{border:1.5px solid #bbb;border-radius:10px;padding:9px 6px;text-align:center;font-size:12px;font-weight:700;letter-spacing:.08em;color:#555;background:#f6f1e7}
 .foot-box.entrance{border-color:#9e1b21;color:#9e1b21;background:#fdf0f0;border-style:dashed}
 .foot-box.booth{border-color:#2f6da3;color:#fff;background:#5b9bd5}
-.foot-left{flex:0 0 auto;display:flex;align-items:flex-end}
-.foot-box.booth{writing-mode:vertical-rl;width:56px;min-height:112px;margin:0;display:grid;place-items:center;padding:12px 6px;letter-spacing:.08em}
+.foot-left{flex:0 0 auto;display:flex;align-items:flex-start}
+.foot-box.booth{writing-mode:vertical-rl;width:56px;min-height:205px;margin:-101px 0 0;display:grid;place-items:center;padding:12px 6px;letter-spacing:.08em}
 .foot-bar{flex:0 0 56px}
+.plan-outside{position:relative;z-index:4;pointer-events:none;display:flex;max-width:312px;margin:0 auto}
+.outside-av{flex:0 0 auto;display:flex;gap:10px;align-items:flex-start;margin-left:66px}
+.plan-outside *{pointer-events:none}
 .bottom-wall{display:flex;max-width:312px;margin:6px auto 0;height:4px}
 .bottom-wall .wall-seg{background:#7a6650}
 .bottom-wall .wall-left{flex:154 1 0}
@@ -49,14 +54,16 @@ body{overflow-x:hidden}
 .bottom-wall .wall-right{flex:66 1 0}
 .plan-bar-row{position:relative;z-index:4;pointer-events:none;display:flex;justify-content:flex-end;max-width:308px;margin:4px auto 0}
 .foot-bar{writing-mode:vertical-rl;width:56px;min-height:104px;display:grid;place-items:center;padding:12px 6px;letter-spacing:.08em;border:1.5px solid #2f6da3;border-radius:10px;background:#5b9bd5;color:#fff;font-size:12px;font-weight:700;text-align:center}
-.plan-reg{position:relative;z-index:4;pointer-events:none;max-width:312px;margin:4px auto 2px;border-top:0;padding-top:6px;display:flex;justify-content:flex-end}
-.reg-inner{width:172px}
-.reg-people{display:flex;justify-content:space-around;margin:0 2px 4px}
-.reg-people span{width:16px;height:16px;border-radius:50%;background:#5b9bd5;border:1.5px solid #2f6da3}
-.reg-desks{display:flex;gap:6px}
-.reg-desks span{flex:1;height:26px;background:#5b9bd5;border:1.5px solid #2f6da3;border-radius:4px}
-.reg-label{margin-top:6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#2f6da3;text-align:center;text-transform:uppercase;line-height:1.35}
-.reg-label small{display:block;color:#666;font-weight:600;font-size:9.5px;letter-spacing:0;text-transform:none}
+.foot-right{display:flex;align-items:flex-end;gap:10px;flex:0 0 auto}
+.foot-reg{width:129px;flex:0 0 129px}
+.plan-outside .foot-reg{position:absolute;left:256px;top:0}
+@media(max-width:560px){.plan-outside{padding-bottom:60px}.plan-outside .foot-reg{left:auto;right:0;top:86px}}
+.reg-inner{width:129px}
+.reg-people{display:flex;justify-content:space-around;margin:0 2px 3px}
+.reg-people span{width:12px;height:12px;border-radius:50%;background:#5b9bd5;border:1.5px solid #2f6da3}
+.reg-desks{display:flex;gap:4px}
+.reg-desks span{flex:1;height:20px;background:#5b9bd5;border:1.5px solid #2f6da3;border-radius:3px}
+.reg-label{margin-top:4px;font-size:9px;font-weight:700;letter-spacing:.05em;color:#2f6da3;text-align:center;text-transform:uppercase;line-height:1.3}
 .foot-box small{display:block;font-weight:400;letter-spacing:0;font-size:11px;margin-top:2px}
 .plan-foot *, .foot-left, .foot-box, .foot-av-group, .foot-entrance, .av-box, .bottom-wall{pointer-events:none}
 </style>
@@ -95,11 +102,11 @@ button.reset{background:#5b2333;color:#fff;border:0;padding:11px 16px;border-rad
 <p class="note">Tap a table on the floor plan to see its guests. In the table list below you can tap any name to edit it, add or remove guests, move a guest to another table, renumber or swap tables, and move a table's position on the plan. All edits save automatically on this device. Works fully offline. Use the Export button below to copy your edited seating and paste it back to Sage.</p>
 <div class="plan" aria-label="Venue floor plan with wedding table numbers — Sky Ballroom, 30 tables">
 <div class="plan-stage">STAGE<span class="stage-dims">30 ft wide × 15 ft deep · Stage high 2.5 ft</span></div>
-<div class="plan-upper"><div class="plan-vip" id="planVip"></div><div class="side-entrance" aria-label="Side entrance near Tables 15 and 17">↵ ENTRANCE<small>Tables 15 &amp; 17</small></div></div>
+<div class="plan-upper"><div class="plan-vip" id="planVip"></div><div class="side-entrance" aria-label="Side entrance — inside the room by the right wall, beside Tables 15 and 17"><span class="side-opening" aria-hidden="true"></span><span class="side-label">ENTRANCE<small>Tables 15 &amp; 17</small></span></div></div>
 <div class="plan-grid" id="planGrid"></div>
-<div class="plan-foot"><div class="foot-left"><div class="foot-box booth">📸 PHOTO BOOTH</div></div><div class="foot-av-group"><div class="av-box" aria-label="AV">AV</div><div class="foot-entrance" aria-label="Main entrance — opening in the bottom wall, to the right of the AV box"><span>ENTRANCE</span><span class="entrance-opening" aria-hidden="true"></span></div></div><div class="foot-bar">🍸 BAR</div></div>
+<div class="plan-foot"><div class="foot-left"><div class="foot-box booth">📸 PHOTO BOOTH</div></div><div class="foot-right"><div class="foot-bar">🍸 BAR</div></div></div>
 <div class="bottom-wall" aria-hidden="true"><span class="wall-seg wall-left"></span><span class="wall-gap"></span><span class="wall-seg wall-right"></span></div>
-<div class="plan-reg" aria-label="Guest registration counter, outside the main room at the bottom right, to the right of the main entrance"><div class="reg-inner"><div class="reg-people" aria-hidden="true"><span></span><span></span><span></span><span></span></div><div class="reg-desks" aria-hidden="true"><span></span><span></span></div><div class="reg-label">Guest Registration<small>Outside · bottom right, right of the main entrance</small></div></div></div>
+<div class="plan-outside"><div class="outside-av"><div class="av-box" aria-label="AV — below the bottom wall, outside the room">AV</div><div class="foot-entrance" aria-label="Main entrance — opening in the bottom wall, to the right of the AV box"><span class="entrance-opening" aria-hidden="true"></span><span>ENTRANCE</span></div></div><div class="foot-reg" aria-label="Guest registration counter, outside the room below the bottom wall, under the Bar, to the right of the main entrance"><div class="reg-people" aria-hidden="true"><span></span><span></span><span></span><span></span></div><div class="reg-desks" aria-hidden="true"><span></span><span></span></div><div class="reg-label">Guest Registration</div></div></div>
 
 </div>
 <div id="detail"><em>Tap a table above to see its guests here.</em></div>
